@@ -23,8 +23,9 @@ Title: Battleship
 ## User Interface
 ## Rules
 ## Assets
-### Images
-* Ship images
+### Images and Textures
+* Ship images for all ships
+* Water texture
 ### Audio
 * Hit sound effect for when ship gets hit
 ### Other
