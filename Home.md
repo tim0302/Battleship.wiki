@@ -12,4 +12,9 @@
 ## User Interface
 ## Rules
 ## Assets
+### Images
 * Ship images
+### Audio
+* Hit sound effect for when ship gets hit
+### Other
+* Fonts for displaying text
