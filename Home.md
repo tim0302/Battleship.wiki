@@ -48,6 +48,7 @@ Edited by @thrisen on 22 Aug 2019
 ### Images and Textures
 * Ship images for all ships
 * Water texture
+* Textures for user interface
 ### Audio
 * Hit sound effect for when ship gets hit
 ### Other
