@@ -53,6 +53,7 @@ Edited by @thrisen on 22 Aug 2019
 * Hit sound effect for when ship gets hit
 * Ship sinking sound effect
 * Fire sound effect for when weapons are fire
-* Background music
+* Background music for in-game
+* Background music for title screen
 ### Other
 * Fonts for displaying text
