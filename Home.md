@@ -51,5 +51,6 @@ Edited by @thrisen on 22 Aug 2019
 * Textures for user interface
 ### Audio
 * Hit sound effect for when ship gets hit
+* Background music
 ### Other
 * Fonts for displaying text
