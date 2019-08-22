@@ -5,7 +5,7 @@
 5. [Rules](#Rules)
 6. [Assets](#Assets)
 
-### Battle Ship
+# Battle Ship
 ## Team and Title Details
 ## Overview of Battle Ship
 ## Game screens and flow
