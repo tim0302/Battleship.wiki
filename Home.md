@@ -7,7 +7,7 @@
 
 # Battle Ship
 ## Team and Title Details
-Teammember: 
+Team member: 
 
 Aiden Quinn
 
