@@ -21,7 +21,6 @@ Title: Battleship
 ## Overview of Battle Ship
 ## Game screens and flow
 ## User Interface
-User Interface 
 
 When the player (user) launches the game, the introduction will be played (welcome screen) , after the introduction finished, the main game screen will be displayed. The game will have four buttons on the screen. Buttons are list as below : -
 * Play: click to start the game
@@ -41,6 +40,8 @@ The player can pause the game or quit while playing by clicking ESC key and thre
 * Surrender: to restart the game
 * Quit: to quit the game or close the game
 If the player wins the game, the player will be able to input their name to record the score on the highest score board if the player applicable.
+
+Edited by @thrisen on 22 Aug 2019
 
 ## Rules
 ## Assets
