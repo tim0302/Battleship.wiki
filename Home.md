@@ -7,26 +7,8 @@
 
 ### Battle Ship
 ## Team and Title Details
-123123
 ## Overview of Battle Ship
-fasfsfsf
-s
-sfsfsf
 ## Game screens and flow
-
-sfsfsfsf
 ## User Interface
-
 ## Rules
-fsfsfsf
-
-sfsfs
-fs
-
-sfsfsfs
-
-
-fsfsf
-
-
 ## Assets
