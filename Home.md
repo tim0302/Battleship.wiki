@@ -7,6 +7,17 @@
 
 # Battle Ship
 ## Team and Title Details
+Teammember: 
+
+Aiden Quinn
+
+Tianyi Sun
+
+Hargun Singh Wadhwa
+
+Thrisen
+
+Title: Battleship
 ## Overview of Battle Ship
 ## Game screens and flow
 ## User Interface
