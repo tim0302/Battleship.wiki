@@ -12,3 +12,4 @@
 ## User Interface
 ## Rules
 ## Assets
+* Ship images
