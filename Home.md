@@ -1,7 +1,6 @@
 1. [Overview of Battle Ship](#Overview-of-Battle-Ship)
 2. [Rules](#Rules)
-3. [Assets](#Assets)
-
+6. [Assets](#Assets)
 
 ### Battle Ship
 
