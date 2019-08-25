@@ -9,13 +9,13 @@
 ## Team and Title Details
 Team member: 
 
-Aiden Quinn
+Aiden Quinn (102363857) 
 
-Tianyi Sun
+Tianyi Sun (102419310)
 
-Hargun Singh Wadhwa
+Hargun Singh Wadhwa (102011567)
 
-Thrisen
+Thrisen (102238751)
 
 Title: Battleship
 ## Overview of Battle Ship
