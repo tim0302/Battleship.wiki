@@ -20,11 +20,13 @@ Thrisen
 Title: Battleship
 ## Overview of Battle Ship
 ## Game screens and flow
+[[https://github.com/102419310/repository/battleship/master/img/presentation1.png|alt=octocat]]
+
 ## User Interface
 
 When the player (user) launches the game, the introduction will be played (welcome screen) , after the introduction finished, the main game screen will be displayed. The game will have four buttons on the screen. Buttons are list as below : -
 * Play: click to start the game
-* Difficultly level 
+* Difficulty level 
     * Easy
     * Medium
     * Hard
@@ -50,10 +52,10 @@ Edited by @thrisen on 22 Aug 2019
 * Water texture
 * Textures for user interface
 ### Audio
-* Hit sound effect for when ship gets hit
+* Hit sound effect for when the ship gets hit
 * Ship sinking sound effect
-* Fire sound effect for when weapons are fire
+* Fire sound effect for when weapons are firing
 * Background music for in-game
-* Background music for title screen
+* Background music for the title screen
 ### Other
 * Fonts for displaying text
