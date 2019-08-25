@@ -20,8 +20,7 @@ Thrisen
 Title: Battleship
 ## Overview of Battle Ship
 ## Game screens and flow
-[[https://github.com/102419310/repository/battleship/master/img/presentation1.png|alt=octocat]]
-
+![Game screens](https://ibb.co/FJ2BSKP)
 ## User Interface
 
 When the player (user) launches the game, the introduction will be played (welcome screen) , after the introduction finished, the main game screen will be displayed. The game will have four buttons on the screen. Buttons are list as below : -
