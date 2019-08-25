@@ -20,9 +20,7 @@ Thrisen
 Title: Battleship
 ## Overview of Battle Ship
 ## Game screens and flow
-![Game screens](https://ibb.co/FJ2BSKP)
-## User Interface
-
+https://i.ibb.co/82qjW0h/Presentation1.png## User Interface
 When the player (user) launches the game, the introduction will be played (welcome screen) , after the introduction finished, the main game screen will be displayed. The game will have four buttons on the screen. Buttons are list as below : -
 * Play: click to start the game
 * Difficulty level 
