@@ -50,6 +50,7 @@ Edited by @thrisen on 22 Aug 2019
 * Ship images for all ships
 * Water texture
 * Textures for user interface
+* Background images
 ### Audio
 * Hit sound effect for when the ship gets hit
 * Ship sinking sound effect
