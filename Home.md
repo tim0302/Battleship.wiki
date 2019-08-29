@@ -19,6 +19,14 @@ Thrisen (102238751)
 
 Title: Battleship
 ## Overview of Battle Ship
+### Storyline
+Battleship is a two-player war based board game in which the players try to guess the location of the other's various ships. A paper and pencil version of the game dates back to World War 1, but most people are familiar with the game through the plastic board game that was first marketed by the Milton Bradley Company in 1967. Since then, the game has spawned various video games and smartphone app variations. Today, the board game version is produced by Hasbro, which acquired Milton Bradley in 1984.
+### Gameplay Overview
+1. It is a 2 player game.
+2. Each player gets 5 different kinds of ship.
+3. Each player has 2 grids on their board i.e., ocean grid and target grid.
+4. There are coordinate on each grid, A-J and 1-9
+5. The ships can only be placed horizontally or vertically and not diagonally.
 ## Game screens and flow
 [[https://github.com/102419310/Battleship/blob/master/Presentation1.png|alt=flow]]
 ## User Interface
@@ -45,6 +53,15 @@ If the player wins the game, the player will be able to input their name to reco
 Edited by @thrisen on 22 Aug 2019
 
 ## Rules
+1. Each player secretly places their 5 ships on their ocean grid without telling.
+2. Player 1 takes a random guess for the coordinate where any ship can be (for player 2 's ocean grid).
+3. The guess either hits or misses, and player 2 shouts out either of the two.
+4. If misses, player 1 places a peg(note:white) on the coordinate guessed but on the target grid.
+5. Player 2 takes a random guess for the coordinate where any ship can be(for player 1's ocean grid).
+6. The guess either hits or misses, and player 2 shouts out either of the two.
+7. If hits, the player 2 places a peg(note:red) on the coordinate guessed on the target grid.
+8. Player 1 places a red point on the ship on the coordinate it gets hit at.
+9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
 ## Assets
 ### Images and Textures
 * Ship images for all ships
