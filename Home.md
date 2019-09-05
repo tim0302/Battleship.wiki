@@ -79,7 +79,7 @@ Edited by @thrisen on 22 Aug 2019
 * Fonts for displaying text
 
 ## Coding Standard 
-###Use:
+### Use:
 Pascal casing for Class name. (ClassName)
 
 Use a noun phrase to name a class (Object)
@@ -108,7 +108,7 @@ Declare member variables at the top of class, with static variables leading.
 
 Use singular names for enums (One, Two, Three) except for bit field enums (One = 1, Two = 2)
 
-###Avoid:
+### Avoid:
 
 Use Hungarian notation to name variables (datatype_variable)
 
@@ -127,6 +127,7 @@ Explicitly specify a type of an enum or values of enums (public enum Counter: ma
 Suffix enum names with Enum (public enum CoinEnum)
 
 References:
+
 https://www.dofactory.com/reference/csharp-coding-standards
 
 https://www.c-sharpcorner.com/UploadFile/8a67c0/C-Sharp-coding-standards-and-naming-conventions/
