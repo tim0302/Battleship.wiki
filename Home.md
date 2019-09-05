@@ -4,6 +4,7 @@
 4. [User Interface](#User-Interface)
 5. [Rules](#Rules)
 6. [Assets](#Assets)
+7. [Coding Standard](#Coding-Standard)
 
 # Battleship
 ## Team and Title Details
@@ -76,3 +77,33 @@ Edited by @thrisen on 22 Aug 2019
 * Background music for the title screen
 ### Other
 * Fonts for displaying text
+
+## Coding Standard 
+###Use:
+Pascal casing for Class name. (ClassName)
+Use a noun phrase to name a class (Object)
+Pascal casing for Namespaces, no underscore and separate logical components with periods. (NameSpace)
+Camel casing for variables and method parameters. (methodParameters)
+Meaningful variable name (firstName, lastName)
+Predefined type names (string, int, bool)
+Implicit type var for local variable declaration (var time = new Counter(); ) except for primitive types (int, string, double, etc)
+Prefix interfaces with I (public interface ICounter{})
+User noun or adjectives as interface name (IRelative, IObject)
+Name source files according to their main classes (public partial class Test (located in Test.cs))
+Organize namespaces with a clearly defined structure (namespace Module.SubModule)
+Vertically align curly brackets
+Declare member variables at the top of class, with static variables leading.
+Use singular names for enums (One, Two, Three) except for bit field enums (One = 1, Two = 2)
+###Avoid:
+Use Hungarian notation to name variables (datatype_variable)
+Abbreviations for variable name (fstN, lstN)
+Single character variable name (a,b,c) except within a loop
+Using screaming caps for constants or readonly variables (CONSTANT)
+Underscores in identifiers except for private static variables (public Counter hour_counter;)
+System type names (String, Int32, Boolean)
+Explicitly specify a type of an enum or values of enums (public enum Counter: many) except for bit fields
+Suffix enum names with Enum (public enum CoinEnum)
+References:
+https://www.dofactory.com/reference/csharp-coding-standards
+https://www.c-sharpcorner.com/UploadFile/8a67c0/C-Sharp-coding-standards-and-naming-conventions/
+http://businessinteriorsidaho.com/wp-content/uploads/2016/09/DotNetCodingStandard.pdf
