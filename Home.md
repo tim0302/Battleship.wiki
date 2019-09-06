@@ -139,6 +139,6 @@ http://businessinteriorsidaho.com/wp-content/uploads/2016/09/DotNetCodingStandar
 All code files contain documentation. Below are some things to note about this documentation.
 * Most functions have summaries describing their purpose
 * Some functions are lacking summaries
-* Comments within functions could be improved. Some functions do could do with more comments describing the purpose of code within them, especially the larger functions
+* Comments within functions could be improved. Some functions do could do with more comments describing the purpose of code within them, especially the larger functions. Many functions contain summaries but are lacking comments.
 * Many variables are lacking comments and summaries. Adding comments and summaries to these would help make their purpose more clear
 * In general, more comments could be added
