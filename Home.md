@@ -136,3 +136,7 @@ https://www.c-sharpcorner.com/UploadFile/8a67c0/C-Sharp-coding-standards-and-nam
 http://businessinteriorsidaho.com/wp-content/uploads/2016/09/DotNetCodingStandard.pdf
 
 ## Documentation
+* Most functions have summaries describing their purpose
+* Some functions are lacking summaries
+* Comments within functions could be improved. Some functions do could do with more comments describing the purpose of code within them, especially the larger functions
+* Many variables are lacking comments. Adding comments to these would help make their purpose more clear
