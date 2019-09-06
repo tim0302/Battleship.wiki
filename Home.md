@@ -140,4 +140,5 @@ All code files contain documentation. Below are some things to note about this d
 * Most functions have summaries describing their purpose
 * Some functions are lacking summaries
 * Comments within functions could be improved. Some functions do could do with more comments describing the purpose of code within them, especially the larger functions
-* Many variables are lacking comments. Adding comments to these would help make their purpose more clear
+* Many variables are lacking comments and summaries. Adding comments and summaries to these would help make their purpose more clear
+* In general, more comments could be added
