@@ -5,7 +5,7 @@
 5. [Rules](#Rules)
 6. [Assets](#Assets)
 7. [Coding Standard](#Coding-Standard)
-8. [Documentation] (#Documentation)
+8. [Documentation](#Documentation)
 
 # Battleship
 ## Team and Title Details
@@ -135,4 +135,4 @@ https://www.c-sharpcorner.com/UploadFile/8a67c0/C-Sharp-coding-standards-and-nam
 
 http://businessinteriorsidaho.com/wp-content/uploads/2016/09/DotNetCodingStandard.pdf
 
-##Documentation
+## Documentation
