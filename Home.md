@@ -6,6 +6,7 @@
 6. [Assets](#Assets)
 7. [Coding Standard](#Coding-Standard)
 8. [Documentation](#Documentation)
+9. [File Name And Description ](#File-Name-And-Description)
 
 # Battleship
 ## Team and Title Details
@@ -142,3 +143,238 @@ All code files contain documentation. Below are some things to note about this d
 * Comments within functions could be improved. Some functions do could do with more comments describing the purpose of code within them, especially the larger functions. Many functions contain summaries but are lacking comments.
 * Many variables are lacking comments and summaries. Adding comments and summaries to these would help make their purpose more clear
 * In general, more comments and summaries could be added
+
+## File-Name-And-Documentation
+
+<table>
+<tbody>
+<tr>
+<td width="153">
+<p>AIHardPlayer.vb</p>
+</td>
+<td width="400">
+<p>IHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>AIMediumPlayer.vb</p>
+</td>
+<td width="400">
+<p>The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>AIOption.vb</p>
+</td>
+<td width="400">
+<p>The option that able to choose the different AI Level</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>AIPlayer.vb</p>
+</td>
+<td width="400">
+<p>The AIPlayer is a type of player. It can randomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>AttackResult.vb</p>
+</td>
+<td width="400">
+<p>AttackResult gives the result after a shot has been made.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>BattleShipGame.vb</p>
+</td>
+<td width="400">
+<p>The BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>Direction.vb</p>
+</td>
+<td width="400">
+<p>The direction the ship can be oriented.</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>ISeaGrid.vb</p>
+</td>
+<td width="400">
+<p>The ISeaGrid defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>Player.vb</p>
+</td>
+<td width="400">
+<p>Player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A Player can also attach.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>ResultOfAttact.vb</p>
+</td>
+<td width="400">
+<p>This provide the result of an attack in the game</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>SeaGrid.vb</p>
+</td>
+<td width="400">
+<p>The SeaGrid is the grid upon which the ships are deployed.</p>
+<p>he grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>SeaGridAdapter.vb</p>
+</td>
+<td width="400">
+<p>The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>Ship.vb</p>
+</td>
+<td width="400">
+<p>A Ship has all the details about itself. For example the shipname,size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>ShipName.vb</p>
+</td>
+<td width="400">
+<p>The names of all of the ships in the gam</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>Tile.vb</p>
+</td>
+<td width="400">
+<p>Tile knows its location on the grid, if it is a ship and if it has been&nbsp; shot before</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>TileView.vb</p>
+</td>
+<td width="400">
+<p>The values that are visible for a given tile.</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>DeploymentControl.vb</p>
+</td>
+<td width="400">
+<p>The DeploymentController controls the players actions during the deployment phase.</p>
+<p>Handles user input for the Deployment phase of the game.</p>
+<p>Involves selecting the ships, deploying ships, changing the direction of the ships to add, randomising deployment, end then ending deployment</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>Discoverycontrol.vb</p>
+</td>
+<td width="400">
+<p>Handles input during the discovery phase of the game.</p>
+<p>Escape opens the game menu. Clicking the mouse will attack a location.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>EndingGameControl.vb</p>
+</td>
+<td width="400">
+<p>The EndingGameController is responsible for managing the interactions at the end of a game</p>
+<p>Draw the end of the game screen, shows the win/lose state</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>GameController.vb</p>
+</td>
+<td width="400">
+<p>The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>GameLogic.vb</p>
+</td>
+<td width="400">
+<p>Opens a new Graphics Window</p>
+<p>and main game.</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>GameResources.vb</p>
+</td>
+<td width="400">
+<p>Gets a Font Loaded in the Resources</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>GameState.vb</p>
+</td>
+<td width="400">
+<p>The Game States represent the state of the Battleships game play. This is used to control the actions and view displayed to the player</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>HighScoreContoller.vb</p>
+</td>
+<td width="400">
+<p>Controls displaying and collecting high score data.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>MenuController.vb</p>
+</td>
+<td width="400">
+<p>The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+</tbody>
+</table>
+
