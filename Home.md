@@ -8,7 +8,7 @@
 8. [Documentation](#Documentation)
 9. [File Name And Description ](#File-Name-And-Description)
 10.[Documentation Yet To Do](#Documentation-Yet-To-Do)
-11.[Bugs with the VB Code]
+11.[Bugs with the VB Code](#Bugs-with-the-VB-Code)
 12.[Extension Ideas][#Extension-Ideas]
 13.[Identified Feature Issues With The C# Code](#Identified-Feature-Issues-With-The-C#-Code)
 
