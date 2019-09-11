@@ -71,8 +71,11 @@ Edited by @thrisen on 22 Aug 2019
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
 ## Bugs with The VB Code
 1. Arrow Key Error
+Arrows wouldn't move the ships in the direction they are supposed to. Sometimes, they wouldn't even do anything. Also, there's only 2 keys made for the rightward and upward directions. What about the other two?  
 [[https://github.com/102419310/Battleship/blob/master/arrowkeyerror.png]]
-
+2. Ship Cannot Fit Error
+When we t
+[[https://github.com/102419310/Battleship/blob/master/shipCannotFit.png]]
 ## Extension Ideas
 
 
