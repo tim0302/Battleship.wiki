@@ -9,8 +9,8 @@
 9. [Coding Standard](#Coding-Standard)
 10. [Documentation](#Documentation)
 11. [File Name And Description ](#File-Name-And-Description)
-12.[Documentation Yet To Do](#Documentation-Yet-To-Do)
-13.[Identified Feature Issues With The C# Code](#Identified-Feature-Issues-With-The-C#-Code)
+12. [Documentation Yet To Do](#Documentation-Yet-To-Do)
+13. [Identified Feature Issues With The C# Code](#Identified-Feature-Issues-With-The-C#-Code)
 
 # Battleship
 ## Team and Title Details
@@ -70,6 +70,8 @@ Edited by @thrisen on 22 Aug 2019
 8. Player 1 places a red point on the ship on the coordinate it gets hit at.
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
 ## Bugs with The VB Code
+1. Arrow Key Error
+[[https://github.com/102419310/Battleship/blob/master/arrowkeyerror.png]]
 
 ## Extension Ideas
 
@@ -387,4 +389,8 @@ All code files contain documentation. Below are some things to note about this d
 </tbody>
 </table>
 ## Documentation Yet To Do
+
+* Errors with VB Code still left to do.
+* Possible add-on features.
+*  
 
