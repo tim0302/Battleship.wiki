@@ -71,6 +71,9 @@ Edited by @thrisen on 22 Aug 2019
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
 ## Bugs with The VB Code
 
+## Extension Ideas
+
+
 ## Assets
 ### Images and Textures
 * Ship images for all ships
