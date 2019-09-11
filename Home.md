@@ -9,7 +9,7 @@
 9. [File Name And Description ](#File-Name-And-Description)
 10.[Documentation Yet To Do](#Documentation-Yet-To-Do)
 11.[Bugs with the VB Code](#Bugs-with-the-VB-Code)
-12.[Extension Ideas][#Extension-Ideas]
+12.[Extension Ideas](#Extension-Ideas)
 13.[Identified Feature Issues With The C# Code](#Identified-Feature-Issues-With-The-C#-Code)
 
 # Battleship
@@ -69,6 +69,8 @@ Edited by @thrisen on 22 Aug 2019
 7. If hits, the player 2 places a peg(note:red) on the coordinate guessed on the target grid.
 8. Player 1 places a red point on the ship on the coordinate it gets hit at.
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
+## Bugs with The VB Code
+
 ## Assets
 ### Images and Textures
 * Ship images for all ships
@@ -381,5 +383,5 @@ All code files contain documentation. Below are some things to note about this d
 </tr>
 </tbody>
 </table>
-## Documentation-Yet-To-Do
+## Documentation Yet To Do
 
