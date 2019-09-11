@@ -74,8 +74,11 @@ Edited by @thrisen on 22 Aug 2019
 Arrows wouldn't move the ships in the direction they are supposed to. Sometimes, they wouldn't even do anything. Also, there's only 2 keys made for the rightward and upward directions. What about the other two?  
 [[https://github.com/102419310/Battleship/blob/master/arrowkeyerror.png]]
 ### 2. Ship Cannot Fit Error
-When we try to move around the 5 peg ship(biggest ship) around the board, we get this error which says "Ship can't fit on the board". Also, we get this same error if the ships are placed at their default coordinates and we hit the play button. The 5 peg ship would simply disappear and we will get this same error  
+When we try to move around the 5 peg ship(biggest ship) around the board, we get this error which says "Ship can't fit on the board". Also, we get this same error if the ships are placed at their default coordinates and we hit the play button. The 5 peg ship would simply disappear and we will get this same error  .
 [[https://github.com/102419310/Battleship/blob/master/shipCannotFit.png]]
+### 3. Ship Placement Error
+When we click on any random coordinate to place a ship, the ship would always get placed 3 coordinates below it. For example, if we click the coordinate (2,7) to place the ship, it would get placed at coordinate (2,4).  
+[[https://github.com/102419310/Battleship/blob/master/shipPlacementError.png]]
 ## Extension Ideas
 
 
