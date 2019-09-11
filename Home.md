@@ -71,7 +71,7 @@ Edited by @thrisen on 22 Aug 2019
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
 ## Bugs with The VB Code
 ### 1. Arrow Key Error
-Arrows wouldn't move the ships in the direction they are supposed to. Sometimes, they wouldn't even do anything. Also, there's only 2 keys made for the rightward and upward directions. What about the other two?  
+Arrows wouldn't place the ships in the direction they are supposed to. The upward direction key wouldn't even work   
 [[https://github.com/102419310/Battleship/blob/master/arrowkeyerror.png]]
 ### 2. Ship Cannot Fit Error
 When we try to move around the 5 peg ship(biggest ship) around the board, we get this error which says "Ship can't fit on the board". Also, we get this same error if the ships are placed at their default coordinates and we hit the play button. The 5 peg ship would simply disappear and we will get this same error  .
@@ -79,7 +79,14 @@ When we try to move around the 5 peg ship(biggest ship) around the board, we get
 ### 3. Ship Placement Error
 When we click on any random coordinate to place a ship, the ship would always get placed 3 coordinates below it. For example, if we click the coordinate (2,7) to place the ship, it would get placed at coordinate (2,4).  
 [[https://github.com/102419310/Battleship/blob/master/shipPlacementError.png]]
+### 4. High Score wouldn't save
+When the player wins the game, the game asks the player to enter his name and it cannot be more than three letters. However, the highscore wouldn't get saved even if you enter it.
+[[https://github.com/102419310/Battleship/blob/master/Highscorenotsaving.PNG]]
 ## Extension Ideas
+* Give the user an option to mute the sound effects.
+* Add different sound effects to different game screens.
+* Add restart game and exit game options.
+* In an advanced mode, if a ship gets destroyed the cells(coordinate) surrounding the ship may also get destroyed, making the gameplay more faster and competitive.
 
 
 ## Assets
