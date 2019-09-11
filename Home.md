@@ -8,8 +8,8 @@
 8. [Assets](#Assets)
 9. [Coding Standard](#Coding-Standard)
 10. [Documentation](#Documentation)
-11. [File Name And Description ](#File-Name-And-Description)
-12. [Documentation Yet To Do](#Documentation-Yet-To-Do)
+11. [Documentation Yet To Do](#Documentation-Yet-To-Do)
+12. [File Name And Description ](#File-Name-And-Description)
 13. [Identified Feature Issues With The C# Code](#Identified-Feature-Issues-With-The-C#-Code)
 
 # Battleship
@@ -167,6 +167,10 @@ All code files contain documentation. Below are some things to note about this d
 * Comments within functions could be improved. Some functions do could do with more comments describing the purpose of code within them, especially the larger functions. Many functions contain summaries but are lacking comments.
 * Many variables are lacking comments and summaries. Adding comments and summaries to these would help make their purpose more clear
 * In general, more comments and summaries could be added
+## Documentation Yet To Do
+*  more Possible add-on features.
+* Documenting all the C# code errors
+
 
 ## File Name And Description
 
