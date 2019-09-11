@@ -70,11 +70,11 @@ Edited by @thrisen on 22 Aug 2019
 8. Player 1 places a red point on the ship on the coordinate it gets hit at.
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
 ## Bugs with The VB Code
-1. Arrow Key Error
+### 1. Arrow Key Error
 Arrows wouldn't move the ships in the direction they are supposed to. Sometimes, they wouldn't even do anything. Also, there's only 2 keys made for the rightward and upward directions. What about the other two?  
 [[https://github.com/102419310/Battleship/blob/master/arrowkeyerror.png]]
-2. Ship Cannot Fit Error
-When we t
+### 2. Ship Cannot Fit Error
+When we try to move around the 5 peg ship(biggest ship) around the board, we get this error which says "Ship can't fit on the board". Also, we get this same error if the ships are placed at their default coordinates and we hit the play button. The 5 peg ship would simply disappear and we will get this same error  
 [[https://github.com/102419310/Battleship/blob/master/shipCannotFit.png]]
 ## Extension Ideas
 
