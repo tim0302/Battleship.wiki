@@ -403,7 +403,6 @@ All code files contain documentation. Below are some things to note about this d
 </table>
 ## Documentation Yet To Do
 
-* Errors with VB Code still left to do.
-* Possible add-on features.
-*  
+*  more Possible add-on features.
+* Documenting all the C# code errors
 
