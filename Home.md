@@ -168,7 +168,7 @@ All code files contain documentation. Below are some things to note about this d
 * Many variables are lacking comments and summaries. Adding comments and summaries to these would help make their purpose more clear
 * In general, more comments and summaries could be added
 
-## File Name And Documentation
+## File Name And Description
 
 <table>
 <tbody>
