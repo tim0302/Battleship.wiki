@@ -4,7 +4,7 @@
 4. [User Interface](#User-Interface)
 5. [Rules](#Rules)
 6. [Bugs with the VB Code](#Bugs-with-the-VB-Code)
-7.[Extension Ideas](#Extension-Ideas)
+7. [Extension Ideas](#Extension-Ideas)
 8. [Assets](#Assets)
 9. [Coding Standard](#Coding-Standard)
 10. [Documentation](#Documentation)
