@@ -1,4 +1,4 @@
-# 1. [Team and Title Details](#Team-and-Title-Details) 
+1. [Team and Title Details](#Team-and-Title-Details) 
 2. [Overview of Battleship](#Overview-of-Battle-Ship)
 3. [Game screens and flow](#Game-screens-and-flow)
 4. [User Interface](#User-Interface)
