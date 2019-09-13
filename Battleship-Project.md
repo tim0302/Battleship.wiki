@@ -22,7 +22,7 @@ Tianyi Sun (102419310)
 
 Hargun Singh Wadhwa (102011567)
 
-Thrisen (102238751)
+Thrisen Sarvesh Punithan (102238751)
 
 Title: Battleship
 ## Overview of Battle Ship
