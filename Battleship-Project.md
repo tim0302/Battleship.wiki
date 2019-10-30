@@ -24,16 +24,19 @@ Hargun Singh Wadhwa (102011567)
 
 Thrisen Sarvesh Punithan (102238751)
 
+Bharat Sagar (102236962)
+
 Title: Battleship
 ## Overview of Battle Ship
 ### Storyline
 Battleship is a two-player war based board game in which the players try to guess the location of the other's various ships. A paper and pencil version of the game dates back to World War 1, but most people are familiar with the game through the plastic board game that was first marketed by the Milton Bradley Company in 1967. Since then, the game has spawned various video games and smartphone app variations. Today, the board game version is produced by Hasbro, which acquired Milton Bradley in 1984.
 ### Gameplay Overview
 1. It is a 2 player game.
-2. Each player gets 5 different kinds of ship.
-3. Each player has 2 grids on their board i.e., ocean grid and target grid.
-4. There are coordinate on each grid, A-J and 1-9
-5. The ships can only be placed horizontally or vertically and not diagonally.
+2. The players place their ships in position at the beginning of the game without the other players knowledge.
+3. Each player gets 5 different kinds of ship.
+4. Each player has 2 grids on their board i.e., ocean grid and target grid.
+5. There are coordinate on each grid, A-J and 1-9
+6. The ships can only be placed horizontally or vertically and not diagonally.
 ## Game screens and flow
 [[https://github.com/102419310/Battleship/blob/master/Presentation1.png|alt=flow]]
 ## User Interface
@@ -69,6 +72,7 @@ Edited by @thrisen on 22 Aug 2019
 7. If hits, the player 2 places a peg(note:red) on the coordinate guessed on the target grid.
 8. Player 1 places a red point on the ship on the coordinate it gets hit at.
 9. In the end, the player whose all ships are found sinking in the water loses the game and the other player wins.
+10. Each player gets only one guess per round.
 ## Bugs with The VB Code
 ### 1. Arrow Key Error
 Arrows wouldn't place the ships in the direction they are supposed to. The upward direction key wouldn't even work   
@@ -92,6 +96,8 @@ When the player wins the game, the game asks the player to enter his name and it
 ## Assets
 ### Images and Textures
 * Ship images for all ships
+* Start up images.
+* Images for buttons (menu).
 * Water texture
 * Textures for user interface
 * Background images
