@@ -158,6 +158,8 @@ Explicitly specify a type of an enum or values of enums (public enum Counter: ma
 
 Suffix enum names with Enum (public enum CoinEnum)
 
+Explicitly mentioning values to enums
+
 References:
 
 https://www.dofactory.com/reference/csharp-coding-standards
